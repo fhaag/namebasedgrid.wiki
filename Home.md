@@ -11,3 +11,12 @@ Name-Based Grid is a WPF grid panel that uses arbitrary names rather than intege
 ## Name-Based Grid on Other Sites
 * [OpenHub](http://www.openhub.net/p/namebasedgrid)
 * [NuGet](http://www.nuget.org/packages/NameBasedGrid/)
+
+## How to Use
+
+Please note that an API reference is available as a CHM file in the downloads section.
+
+* [Why use Name-Based Grid?](Why-use-Name-Based-Grid_)
+* [Getting started](Getting-started)
+* [How to use Name-Based Grid?](How-to-use-Name-Based-Grid_)
+* [FAQ](FAQ)
